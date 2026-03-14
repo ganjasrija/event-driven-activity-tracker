@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pika
+python-dotenv
+pydantic[email]
+pytest
+requests
+mysql-connector-python
